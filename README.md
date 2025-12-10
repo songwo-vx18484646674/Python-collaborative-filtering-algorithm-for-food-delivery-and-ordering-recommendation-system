@@ -67,9 +67,12 @@ Pycharm、Python3及以上版本，Django3.6及以上版本，mysql8，navicat�
 ![输入图片说明](image19.png)
 
 ## 推荐展示
+![输入图片说明](image41.png)
+![输入图片说明](image42.png)
 
 
-
+## 代码展示
+![输入图片说明](image55.png)
 
 
 
